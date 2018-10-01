@@ -1,4 +1,4 @@
-# Abstract
+## Abstract
 A finite-state machine (FSM) is an important abstraction for solving several problems, including
 regular-expression matching, tokenizing text, and Huffman decoding.
 
@@ -14,5 +14,5 @@ hardware, including vector instructions and multiple processors/cores.
 For instance, on benchmarks from three FSM applications: regular expressions, Huffman decoding, and
 HTML tokenization, the parallel algorithm achieves up to a 3× speedup over optimized sequential baselines on a single core, and linear speedups up to 21× on 8 cores.
 
-# Link
+## Link
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/asplos302-mytkowicz.pdf
